@@ -1,0 +1,70 @@
+/* style.css - updated to support viewer UI */
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f4f7fb;color:#222}
+header{background:#0b3d91;color:#fff;padding:14px 18px;text-align:center}
+header nav a{color:#fff;margin:0 8px;text-decoration:none;font-weight:600}
+header nav a.active{text-decoration:underline}
+.hero{padding:40px 20px;text-align:center;background:#eaf2ff}
+.btn{background:#0b3d91;color:#fff;padding:8px 12px;border-radius:6px;display:inline-block;margin-top:0;text-decoration:none;border:none;cursor:pointer}
+.program-list{max-width:900px;margin:20px auto;padding:0 16px;list-style:none}
+.program-list li{background:#fff;padding:12px;border-radius:8px;border:1px solid #e1e7f0;margin:8px 0;cursor:pointer;transition:transform .12s,box-shadow .12s}
+.program-list li:hover{transform:translateY(-3px);box-shadow:0 6px 18px rgba(11,61,145,0.08)}
+.program-list li:active{transform:translateY(-1px)}
+.program-list li::marker{display:none}
+footer{background:#0b3d91;color:#fff;padding:10px 0;text-align:center;margin-top:30px}
+form{max-width:600px;margin:16px auto;display:flex;flex-direction:column;gap:10px}
+input,textarea{padding:10px;border-radius:6px;border:1px solid #ccd7e6}
+button
+{background:#0b3d91;color:#fff;padding:10px;border:none;border-radius:6px;cursor:pointer}
+
+/* Add a container for perfect alignment */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 16px;
+  box-sizing: border-box;
+}
+
+/* Update header, hero, footer, and program-list to use .container */
+header, .hero, footer, .program-list, .file-notice {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+header > *, .hero > *, footer > *, .file-notice > * {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 900px;
+}
+
+/* Ensure .program-list li and .code-wrapper align with container */
+.program-list, .code-wrapper, .file-notice {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Viewer styles */
+.hidden{display:none}
+.viewer-toolbar{display:flex;align-items:center;gap:8px;padding:12px;background:#fff;border-bottom:1px solid #e6eef9;position:sticky;top:0;z-index:10;border-radius:8px 8px 0 0}
+.viewer-toolbar .spacer{flex:1}
+.code-wrapper{padding:14px;background:#0f1724;color:#e6eef9;border-radius:0 0 8px 8px;overflow:auto;max-height:60vh}
+.code-wrapper pre{margin:0;white-space:pre;overflow:auto;font-family:monospace;font-size:13px;line-height:1.45}
+.file-notice{max-width:900px;margin:10px auto;padding:6px 12px;color:#0b3d91;opacity:0;transition:opacity .2s;text-align:center}
+.file-notice.visible{opacity:1}
+
+/* Simple token styles for the built-in highlighter */
+.token-comment{color:#7f9f6a;font-style:italic}
+.token-string{color:#f3c677}
+.token-type{color:#7ec4ff;font-weight:700}
+.token-keyword{color:#d998ff;font-weight:700}
+.token-func{color:#ffcf9f}
+.token-number{color:#ff9fb4}
+
+/* small screens */
+@media (max-width:640px){
+  .container {
+    max-width: 100%;
+    padding: 0 6px;
+  }
+  .code-wrapper{max-height:50vh;padding:10px}
+  .viewer-toolbar{flex-wrap:wrap;gap:6px}
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab Manual - CN Lab (Updated)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Computer Network Lab Manual</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="about.html">About</a> |
+      <a href="lab-manual.html" class="active">Lab Manual</a> |
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="listSection">
+      <h2>Select a Program</h2>
+      <ul class="program-list" id="programList">
+        <li data-file="programs/bit_stuffing.c">1. Framing Methods (Bit Stuffing)</li>
+        <li data-file="programs/CRC.c">2. CRC Code Computation</li>
+        <li data-file="programs/sliding_window.c">3. Sliding Window & Go-Back-N</li>
+        <li data-file="programs/dijkstra.c">4. Dijkstra's Algorithm</li>
+        <li data-file="programs/broadcast_tree.c">5. Broadcast Tree</li>
+        <li data-file="programs/distance_vector.c">6. Distance Vector Routing</li>
+        <li data-file="programs/encryption.c">7. Data Encryption & Decryption</li>
+        <li data-file="programs/leaky_bucket.c">8. Leaky Bucket Algorithm</li>
+        <li data-file="programs/frame_sorting.c">9. Frame Sorting in Buffer</li>
+        <li data-file="programs/wireshark_ns2.txt">10. Wireshark & NS2 Simulations (notes)</li>
+      </ul>
+      <p class="hint">Click a program to view it in this page. Use the toolbar to go back, download, or copy code.</p>
+    </section>
+
+    <section id="viewerSection" class="hidden">
+      <div class="viewer-toolbar">
+        <button id="backBtn" class="btn">← Back</button>
+        <div class="spacer"></div>
+        <button id="copyBtn" class="btn">Copy</button>
+        <button id="downloadBtn" class="btn">Download</button>
+      </div>
+
+      <div id="viewerContent" class="code-wrapper">
+        <pre><code id="codeBlock" class="language-c" tabindex="0"></code></pre>
+      </div>
+
+      <div id="fileNotice" class="file-notice"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Computer Networks Lab</p>
+  </footer>
+</body>
+</html>
